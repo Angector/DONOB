@@ -1,0 +1,5 @@
+[functions.academic-search]
+verify_jwt = true
+
+[functions.research-assistant]
+verify_jwt = true
